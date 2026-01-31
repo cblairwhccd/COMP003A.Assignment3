@@ -15,5 +15,21 @@ class Program
         /* Calculate age for readiness category */
         int age = currentYear - birthYear;
         Console.WriteLine($"\nCalculated Age: {age}");
+
+        /* Select readiness category */
+        string readinessCategory;
+        if (age >= 18)
+        {
+            readinessCategory = "Adult";
+        }
+        else if (age >= 14)
+        {
+            readinessCategory = "High Schooler";
+        }
+        else
+        {
+            readinessCategory = "Child";
+        }
+        Console.WriteLine($"Readiness Category: {readinessCategory}");
     }
 }
