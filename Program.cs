@@ -51,6 +51,34 @@ class Program
             }
             /* Otherwise, no requirements are met; therefore, not ready */
         }
-        Console.WriteLine($"\nReadiness Status: {readinessStatus}");
+        Console.WriteLine($"\nReadiness Status: {readinessStatus}\n");
+
+        /* Prompt and show guidance */
+        Console.WriteLine("Select a guidance option:");
+        Console.WriteLine("1 - Academic Planning");
+        Console.WriteLine("2 - Personal Planning");
+        Console.WriteLine("3 - Career Planning");
+        Console.Write("Enter choice: ");
+        string guidance = null;
+        string option = Console.ReadLine();
+        switch (option)
+        {
+            case "1":
+                guidance = "Meet with an academic advisor to plan your next term.";
+                break;
+            case "2":
+                guidance = "Meet with a counselor (100 building) for further advice.";
+                break;
+            case "3":
+                guidance = "Visit the WIN center (900 building) for career advice and resources.";
+                break;
+            default:
+                Console.WriteLine("\nInvalid selection.");
+                break;
+        }
+        if (guidance != null)
+        {
+            Console.WriteLine($"\nGuidance:\n{guidance}");
+        }
     }
 }
